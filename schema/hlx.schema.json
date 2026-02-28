@@ -1,0 +1,472 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schema/hlx.schema.json",
+  "title": "Line 6 HLX Preset (Observed HX Stomp/Viewer Profile)",
+  "description": "Derived from observed .hlx exports and helix-preset-viewer source. This schema is intentionally permissive to preserve unknown fields.",
+  "type": "object",
+  "required": [
+    "version",
+    "schema",
+    "data",
+    "meta"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "schema": {
+      "type": "string"
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "original": {
+          "type": "integer"
+        },
+        "pbn": {
+          "type": "integer"
+        },
+        "premium": {
+          "type": "integer"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "device",
+        "device_version",
+        "meta",
+        "tone"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "device": {
+          "type": "integer"
+        },
+        "device_version": {
+          "type": "integer"
+        },
+        "meta": {
+          "type": "object",
+          "required": [
+            "application",
+            "appversion",
+            "build_sha",
+            "modifieddate",
+            "name"
+          ],
+          "additionalProperties": true,
+          "properties": {
+            "application": {
+              "type": "string"
+            },
+            "appversion": {
+              "type": "integer"
+            },
+            "build_sha": {
+              "type": "string"
+            },
+            "modifieddate": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            }
+          }
+        },
+        "tone": {
+          "type": "object",
+          "required": [
+            "dsp0",
+            "dsp1",
+            "global",
+            "variax",
+            "snapshot0",
+            "snapshot1",
+            "snapshot2"
+          ],
+          "additionalProperties": true,
+          "properties": {
+            "dsp0": {
+              "$ref": "#/$defs/dsp"
+            },
+            "dsp1": {
+              "$ref": "#/$defs/dsp"
+            },
+            "global": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "variax": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "footswitch": {
+              "$ref": "#/$defs/footswitchMap"
+            },
+            "controller": {
+              "$ref": "#/$defs/controllerMap"
+            },
+            "snapshot0": {
+              "$ref": "#/$defs/snapshot"
+            },
+            "snapshot1": {
+              "$ref": "#/$defs/snapshot"
+            },
+            "snapshot2": {
+              "$ref": "#/$defs/snapshot"
+            }
+          },
+          "patternProperties": {
+            "^dsp\\d+$": {
+              "$ref": "#/$defs/dsp"
+            },
+            "^snapshot\\d+$": {
+              "$ref": "#/$defs/snapshot"
+            },
+            "^commandInst\\d+$": {
+              "$ref": "#/$defs/commandInst"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "scalar": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "integer"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "freeObject": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "block": {
+      "type": "object",
+      "required": [
+        "@model"
+      ],
+      "properties": {
+        "@model": {
+          "type": "string"
+        },
+        "@path": {
+          "type": "integer"
+        },
+        "@position": {
+          "type": "integer"
+        },
+        "@type": {
+          "type": "integer"
+        },
+        "@enabled": {
+          "type": "boolean"
+        },
+        "@input": {
+          "type": "integer"
+        },
+        "@output": {
+          "type": "integer"
+        },
+        "@cab": {
+          "type": "string"
+        },
+        "@mic": {
+          "type": "integer"
+        },
+        "@bypassvolume": {
+          "type": "number"
+        },
+        "@favorite": {
+          "type": "integer"
+        },
+        "@no_snapshot_bypass": {
+          "type": "boolean"
+        },
+        "@stereo": {
+          "type": "boolean"
+        },
+        "@trails": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "dsp": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^(block\\d+|cab\\d+|inputA|inputB|outputA|outputB|split|join)$": {
+          "$ref": "#/$defs/block"
+        }
+      }
+    },
+    "snapshotBlocksDsp": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^(block\\d+|split|join)$": {
+          "type": "boolean"
+        }
+      }
+    },
+    "snapshotBlocks": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^dsp\\d+$": {
+          "$ref": "#/$defs/snapshotBlocksDsp"
+        }
+      }
+    },
+    "snapshotControllerValue": {
+      "type": "object",
+      "required": [
+        "@value"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "@value": {
+          "$ref": "#/$defs/scalar"
+        },
+        "@fs_enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "snapshotControllers": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^dsp\\d+$": {
+          "type": "object",
+          "additionalProperties": true,
+          "patternProperties": {
+            "^block\\d+$": {
+              "type": "object",
+              "additionalProperties": true,
+              "patternProperties": {
+                "^.+$": {
+                  "$ref": "#/$defs/snapshotControllerValue"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "controllerAssignment": {
+      "type": "object",
+      "required": [
+        "@min",
+        "@max",
+        "@controller",
+        "@snapshot_disable"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "@min": {
+          "$ref": "#/$defs/scalar"
+        },
+        "@max": {
+          "$ref": "#/$defs/scalar"
+        },
+        "@controller": {
+          "type": "integer"
+        },
+        "@snapshot_disable": {
+          "type": "boolean"
+        },
+        "@fs_enabled": {
+          "type": "boolean"
+        },
+        "@fs_primary": {
+          "type": "boolean"
+        },
+        "@fs_ledcolor": {
+          "type": "integer"
+        },
+        "@fs_label": {
+          "type": "string"
+        },
+        "@fs_customlabel": {
+          "type": "string"
+        },
+        "@fs_customcolor": {
+          "type": "integer"
+        },
+        "@fs_momentary": {
+          "type": "boolean"
+        }
+      }
+    },
+    "controllerMap": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^dsp\\d+$": {
+          "type": "object",
+          "additionalProperties": true,
+          "patternProperties": {
+            "^block\\d+$": {
+              "type": "object",
+              "additionalProperties": true,
+              "patternProperties": {
+                "^.+$": {
+                  "$ref": "#/$defs/controllerAssignment"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "footswitchAssignment": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "@fs_enabled": {
+          "type": "boolean"
+        },
+        "@fs_index": {
+          "type": "integer"
+        },
+        "@fs_label": {
+          "type": "string"
+        },
+        "@fs_ledcolor": {
+          "type": "integer"
+        },
+        "@fs_momentary": {
+          "type": "boolean"
+        },
+        "@fs_primary": {
+          "type": "boolean"
+        },
+        "@fs_customlabel": {
+          "type": "string"
+        },
+        "@fs_customcolor": {
+          "type": "integer"
+        },
+        "@behavior": {
+          "type": "integer"
+        },
+        "@position": {
+          "type": "integer"
+        },
+        "@wait": {
+          "type": "integer"
+        },
+        "@overthresh": {
+          "type": "boolean"
+        }
+      }
+    },
+    "footswitchMap": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^dsp\\d+$": {
+          "type": "object",
+          "additionalProperties": true,
+          "patternProperties": {
+            "^block\\d+$": {
+              "$ref": "#/$defs/footswitchAssignment"
+            }
+          }
+        }
+      }
+    },
+    "commandInst": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "@waittime": {
+          "type": "integer"
+        },
+        "@command": {
+          "type": "integer"
+        },
+        "@channel": {
+          "type": "integer"
+        },
+        "@bank32": {
+          "type": "integer"
+        },
+        "@bank0": {
+          "type": "integer"
+        },
+        "@program": {
+          "type": "integer"
+        }
+      }
+    },
+    "snapshotCommands": {
+      "type": "object",
+      "additionalProperties": true,
+      "patternProperties": {
+        "^commandInst\\d+$": {
+          "$ref": "#/$defs/freeObject"
+        }
+      }
+    },
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "@name",
+        "@tempo",
+        "@valid",
+        "@pedalstate",
+        "@ledcolor",
+        "blocks"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "@name": {
+          "type": "string"
+        },
+        "@custom_name": {
+          "type": "boolean"
+        },
+        "@tempo": {
+          "type": "number"
+        },
+        "@valid": {
+          "type": "boolean"
+        },
+        "@pedalstate": {
+          "type": "integer"
+        },
+        "@ledcolor": {
+          "type": "integer"
+        },
+        "blocks": {
+          "$ref": "#/$defs/snapshotBlocks"
+        },
+        "controllers": {
+          "$ref": "#/$defs/snapshotControllers"
+        },
+        "commands": {
+          "$ref": "#/$defs/snapshotCommands"
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

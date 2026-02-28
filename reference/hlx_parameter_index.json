@@ -1,0 +1,5677 @@
+{
+  "summary": {
+    "generated_at": "2026-02-28T17:14:48.990Z",
+    "source_files": {
+      "examples_dir": "example_patches",
+      "viewer_models": "helix-preset-viewer-master/src/hxModels.js",
+      "viewer_labels": "helix-preset-viewer-master/src/hxLabels.js"
+    },
+    "coverage": {
+      "files_count": 132,
+      "tone_top_keys": [
+        "commandInst1",
+        "controller",
+        "dsp0",
+        "dsp1",
+        "footswitch",
+        "global",
+        "snapshot0",
+        "snapshot1",
+        "snapshot2",
+        "variax"
+      ],
+      "dsp_keys": [
+        "dsp0",
+        "dsp1"
+      ],
+      "snapshot_keys": [
+        "snapshot0",
+        "snapshot1",
+        "snapshot2"
+      ],
+      "block_entry_ids": [
+        "block0",
+        "block1",
+        "block2",
+        "block3",
+        "block4",
+        "block5",
+        "block6",
+        "block7",
+        "cab0",
+        "cab1",
+        "inputA",
+        "inputB",
+        "join",
+        "outputA",
+        "outputB",
+        "split"
+      ]
+    },
+    "counts": {
+      "models_total_union": 391,
+      "models_observed": 267,
+      "models_viewer": 260,
+      "models_observed_only": 131,
+      "models_viewer_only": 124,
+      "parameters_total": 416
+    }
+  },
+  "parameters": [
+    {
+      "parameter": "125Hz",
+      "display_label": "125Hz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "150Hz",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "16kHz",
+      "display_label": "16kHz",
+      "models": [
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "1kHz",
+      "display_label": "1kHz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "250Hz",
+      "display_label": "250Hz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "2kHz",
+      "display_label": "2kHz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_AmpSVT4Pro",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 3,
+      "usage_count": 7
+    },
+    {
+      "parameter": "300Hz",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "31p25Hz",
+      "display_label": "31p25Hz",
+      "models": [
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "33Hz",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "4kHz",
+      "display_label": "4kHz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "500Hz",
+      "display_label": "500Hz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "5kHz",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "600Hz",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "62p5Hz",
+      "display_label": "62p5Hz",
+      "models": [
+        "HD2_AmpDelSol300",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "80Hz",
+      "display_label": "80Hz",
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "8kHz",
+      "display_label": "8kHz",
+      "models": [
+        "HD2_AmpSVT4Pro",
+        "HD2_EQGraphic10Band"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "900Hz",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "A Level",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowJoin"
+      ],
+      "model_count": 1,
+      "usage_count": 132
+    },
+    {
+      "parameter": "A Pan",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowJoin"
+      ],
+      "model_count": 1,
+      "usage_count": 132
+    },
+    {
+      "parameter": "AM",
+      "display_label": "AM",
+      "models": [
+        "HD2_RingModulatorAMRingMod"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "AMFreq",
+      "display_label": "AM Frequency",
+      "models": [
+        "HD2_RingModulatorAMRingMod"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Angle",
+      "display_label": null,
+      "models": [
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan"
+      ],
+      "model_count": 39,
+      "usage_count": 106
+    },
+    {
+      "parameter": "Asym",
+      "display_label": "Asym",
+      "models": [
+        "HD2_DistKWB"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Attack",
+      "display_label": "Attack",
+      "models": [
+        "HD2_CompressorAutoSwell",
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorKinkyComp",
+        "HD2_CompressorRochesterComp",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DistHorizonDrive",
+        "HD2_DistObsidian7000",
+        "HD2_DistThrifterFuzz",
+        "HD2_FilterAutoFilter",
+        "HD2_FilterMysterFilter",
+        "HD2_FM4AttackSynth",
+        "HD2_FM4SynthString",
+        "HD2_Synth3NoteGenerator",
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 14,
+      "usage_count": 62
+    },
+    {
+      "parameter": "AutoEQ",
+      "display_label": null,
+      "models": [
+        "L6SPB_PolyWham"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "B Level",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowJoin"
+      ],
+      "model_count": 1,
+      "usage_count": 132
+    },
+    {
+      "parameter": "B Pan",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowJoin"
+      ],
+      "model_count": 1,
+      "usage_count": 132
+    },
+    {
+      "parameter": "B Polarity",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowJoin"
+      ],
+      "model_count": 1,
+      "usage_count": 132
+    },
+    {
+      "parameter": "BalanceA",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowSplitY"
+      ],
+      "model_count": 1,
+      "usage_count": 125
+    },
+    {
+      "parameter": "BalanceB",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowSplitY"
+      ],
+      "model_count": 1,
+      "usage_count": 125
+    },
+    {
+      "parameter": "Bass",
+      "display_label": "Bass",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpAgua51",
+        "HD2_AmpAguaSledge",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_AmpWoodyBlue",
+        "HD2_DelayCosmosEcho",
+        "HD2_DistDerangedMaster",
+        "HD2_DistKWB",
+        "HD2_DistObsidian7000",
+        "HD2_DistRegalBassDI",
+        "HD2_DistTeemah",
+        "HD2_DistValveDriver",
+        "HD2_DL4DigDelay",
+        "HD2_DM4BuzzSaw",
+        "HD2_DM4FacialFuzz",
+        "HD2_DM4Overdrive",
+        "HD2_DM4Screamer",
+        "HD2_DM4SubOctFuzz",
+        "HD2_DM4TubeDrive",
+        "HD2_PreampPlacaterDirty",
+        "VIC_PitchTwelveString"
+      ],
+      "model_count": 69,
+      "usage_count": 122
+    },
+    {
+      "parameter": "Bass Cut",
+      "display_label": null,
+      "models": [
+        "HD2_DistPrizeDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "BassBoost",
+      "display_label": null,
+      "models": [
+        "VIC_DynPlate",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 4,
+      "usage_count": 21
+    },
+    {
+      "parameter": "BassFreq",
+      "display_label": "Bass Frequency",
+      "models": [
+        "HD2_TremoloHarmonic",
+        "VIC_DynPlate",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 5,
+      "usage_count": 22
+    },
+    {
+      "parameter": "BBD Size",
+      "display_label": "BBD Size",
+      "models": [
+        "HD2_DelayAdriaticDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 12
+    },
+    {
+      "parameter": "Bias",
+      "display_label": "Bias",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100"
+      ],
+      "model_count": 48,
+      "usage_count": 74
+    },
+    {
+      "parameter": "BiasX",
+      "display_label": "Bias X",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100"
+      ],
+      "model_count": 48,
+      "usage_count": 74
+    },
+    {
+      "parameter": "BitDepth",
+      "display_label": "Bit Depth",
+      "models": [
+        "HD2_DelayCrissCross",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DistBitcrusher"
+      ],
+      "model_count": 4,
+      "usage_count": 14
+    },
+    {
+      "parameter": "Blend",
+      "display_label": "Blend",
+      "models": [
+        "HD2_CompressorOptoComp",
+        "HD2_DistAmpegScramblerOD",
+        "HD2_DistObsidian7000",
+        "VIC_PitchTwelveString"
+      ],
+      "model_count": 4,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Boomerang",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Boost",
+      "display_label": "Boost",
+      "models": [
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Oblivion",
+        "HD2_DistKinkyBoost"
+      ],
+      "model_count": 6,
+      "usage_count": 13
+    },
+    {
+      "parameter": "Bright",
+      "display_label": "Bright",
+      "models": [
+        "HD2_AmpAgua51",
+        "HD2_AmpDelSol300",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpGSG100",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWoodyBlue",
+        "HD2_DistHorizonDrive",
+        "HD2_DistKinkyBoost"
+      ],
+      "model_count": 13,
+      "usage_count": 34
+    },
+    {
+      "parameter": "Bright1",
+      "display_label": null,
+      "models": [
+        "HD2_AmpCartographer"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Bright2",
+      "display_label": null,
+      "models": [
+        "HD2_AmpCartographer"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "BrightSW",
+      "display_label": null,
+      "models": [
+        "HD2_AmpArchetypeClean"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "BrtDrive",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpMoonJump"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "bypass",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowSplitAB",
+        "HD2_AppDSPFlowSplitXOver",
+        "HD2_AppDSPFlowSplitY"
+      ],
+      "model_count": 3,
+      "usage_count": 132
+    },
+    {
+      "parameter": "C45",
+      "display_label": "C45",
+      "models": [
+        "HD2_AmpPlacaterDirty",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Center",
+      "display_label": null,
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "CenterBoost",
+      "display_label": null,
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Cents1",
+      "display_label": "Cents 1",
+      "models": [
+        "HD2_DelayPitch",
+        "HD2_PitchDualPitch",
+        "HD2_PitchSimplePitch",
+        "HD2_ReverbPlateaux"
+      ],
+      "model_count": 4,
+      "usage_count": 25
+    },
+    {
+      "parameter": "Cents2",
+      "display_label": "Cents 2",
+      "models": [
+        "HD2_PitchDualPitch",
+        "HD2_ReverbPlateaux"
+      ],
+      "model_count": 2,
+      "usage_count": 8
+    },
+    {
+      "parameter": "Ch Vol",
+      "display_label": null,
+      "models": [
+        "HD2_AmpAgua51",
+        "HD2_AmpAguaSledge",
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 3,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Ch1 Bass",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1 Boost",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1 Drive",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1 Master",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1 Mid",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1 Mid Freq",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1 Treble",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Ch1Drive",
+      "display_label": null,
+      "models": [
+        "HD2_AmpMatchstickCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "ChorusIntensity",
+      "display_label": "Chorus Intensity",
+      "models": [
+        "HD2_Chorus70sChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "ChVol",
+      "display_label": "Channel Volume",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDelSol300",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_AmpWoodyBlue",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 55,
+      "usage_count": 83
+    },
+    {
+      "parameter": "Class_AB_A",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Clipping",
+      "display_label": "Clipping",
+      "models": [
+        "HD2_DistDeezOneMod",
+        "HD2_DistHeirApparent",
+        "HD2_DistTeemah",
+        "HD2_DistVitalDist"
+      ],
+      "model_count": 4,
+      "usage_count": 23
+    },
+    {
+      "parameter": "CloseThreshold",
+      "display_label": "Close Threshold",
+      "models": [
+        "HD2_DistBitcrusher",
+        "HD2_GateHardGate"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Compress",
+      "display_label": "Compression",
+      "models": [
+        "HD2_DistIndustrialFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Compression",
+      "display_label": null,
+      "models": [
+        "HD2_CompressorOptoComp"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Condition",
+      "display_label": "Condition",
+      "models": [
+        "HD2_ReverbParticle"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Contour",
+      "display_label": null,
+      "models": [
+        "HD2_AmpDelSol300"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Crossfeed",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Cut",
+      "display_label": null,
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpEssexA30",
+        "HD2_AmpMatchstickCh1"
+      ],
+      "model_count": 4,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Damping",
+      "display_label": null,
+      "models": [
+        "VIC_DynPlate",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 5,
+      "usage_count": 43
+    },
+    {
+      "parameter": "decay",
+      "display_label": null,
+      "models": [
+        "HelixStomp_AppDSPFlowInput"
+      ],
+      "model_count": 1,
+      "usage_count": 264
+    },
+    {
+      "parameter": "Decay",
+      "display_label": "Decay",
+      "models": [
+        "HD2_CompressorAutoSwell",
+        "HD2_DistBitcrusher",
+        "HD2_FilterAutoFilter",
+        "HD2_GateHardGate",
+        "HD2_GateNoiseGate",
+        "HD2_Reverb63Spring",
+        "HD2_ReverbCave",
+        "HD2_ReverbChamber",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbEcho",
+        "HD2_ReverbGanymede",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbHall",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbOcto",
+        "HD2_ReverbPlate",
+        "HD2_ReverbPlateaux",
+        "HD2_ReverbRoom",
+        "HD2_ReverbSearchlights",
+        "HD2_ReverbSpring",
+        "HD2_Synth3NoteGenerator",
+        "VIC_DynPlate",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 25,
+      "usage_count": 94
+    },
+    {
+      "parameter": "Deep",
+      "display_label": null,
+      "models": [
+        "HD2_AmpAgua51",
+        "HD2_AmpDasBenzinMega"
+      ],
+      "model_count": 2,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Delay",
+      "display_label": "Delay",
+      "models": [
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_8x10SVTAVWithPan",
+        "HD2_ReverbGlitz"
+      ],
+      "model_count": 24,
+      "usage_count": 83
+    },
+    {
+      "parameter": "DelayVoice1",
+      "display_label": "Delay Voice 1",
+      "models": [
+        "HD2_DelayHarmonyDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "DelayVoice2",
+      "display_label": "Delay Voice 2",
+      "models": [
+        "HD2_DelayHarmonyDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Depth",
+      "display_label": "Depth",
+      "models": [
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpCartographer",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpPVVitriolLead",
+        "HD2_Chorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayDualDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4UVibe",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_ReverbGlitz",
+        "HD2_TremoloPattern",
+        "HD2_VibratoBubbleVibrato"
+      ],
+      "model_count": 22,
+      "usage_count": 61
+    },
+    {
+      "parameter": "Diffusion",
+      "display_label": "Diffusion",
+      "models": [
+        "HD2_ReverbNonLinear",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 4,
+      "usage_count": 34
+    },
+    {
+      "parameter": "Direction",
+      "display_label": "Direction",
+      "models": [
+        "HD2_FilterAutoFilter",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 2,
+      "usage_count": 7
+    },
+    {
+      "parameter": "Distance",
+      "display_label": null,
+      "models": [
+        "HD2_Cab1x12DelSol",
+        "HD2_Cab1x12Grammatico5E3",
+        "HD2_Cab1x18DelSol",
+        "HD2_Cab1x18WoodyBlue",
+        "HD2_Cab2x12Interstate",
+        "HD2_Cab2x15Brute",
+        "HD2_Cab4x121960T75",
+        "HD2_Cab4X12CaliV30",
+        "HD2_Cab4x12Greenback20",
+        "HD2_Cab4x12Greenback25",
+        "HD2_Cab4x12WhoWatt100",
+        "HD2_Cab6x10CaliPower",
+        "HD2_Cab8x10SVBeast",
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan"
+      ],
+      "model_count": 52,
+      "usage_count": 137
+    },
+    {
+      "parameter": "Distortion",
+      "display_label": "Distortion",
+      "models": [
+        "HD2_DistObsidian7000"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Doubles",
+      "display_label": "Doubles",
+      "models": [
+        "HD2_DelayDoubleDouble"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Drip",
+      "display_label": null,
+      "models": [
+        "HD2_ReverbHxSpring"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Drive",
+      "display_label": "Drive",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpAgua51",
+        "HD2_AmpAguaSledge",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_AmpWoodyBlue",
+        "HD2_DistAmpegScramblerOD",
+        "HD2_DistDeezOneMod",
+        "HD2_DistDeezOneVintage",
+        "HD2_DistDerangedMaster",
+        "HD2_DistHorizonDrive",
+        "HD2_DistIndustrialFuzz",
+        "HD2_DistKinkyBoost",
+        "HD2_DistObsidian7000",
+        "HD2_DistPrizeDrive",
+        "HD2_DistStuporOD",
+        "HD2_DistThrifterFuzz",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_DM4BuzzSaw",
+        "HD2_DM4FacialFuzz",
+        "HD2_DM4Overdrive",
+        "HD2_DM4Screamer",
+        "HD2_DM4SubOctFuzz",
+        "HD2_DM4TubeDrive",
+        "HD2_FilterMutantFilter",
+        "HD2_PreampPlacaterDirty",
+        "Line6BronzeMaster"
+      ],
+      "model_count": 68,
+      "usage_count": 119
+    },
+    {
+      "parameter": "Drive2",
+      "display_label": null,
+      "models": [
+        "HD2_AmpCartographer"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Dry Level",
+      "display_label": "Dry Level",
+      "models": [
+        "HD2_DelayDoubleDouble"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "DryCtrl",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "DryLevel",
+      "display_label": "Dry Level",
+      "models": [
+        "HD2_Synth3NoteGenerator",
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "DryPan",
+      "display_label": "Dry Pan",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "DryThru",
+      "display_label": "Dry Thru",
+      "models": [
+        "HD2_DelayCosmosEcho",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_SendMono1"
+      ],
+      "model_count": 3,
+      "usage_count": 13
+    },
+    {
+      "parameter": "Ducking",
+      "display_label": "Ducking",
+      "models": [
+        "HD2_DelayDuckedDelay",
+        "HD2_DL4DynamicDelayStereo"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "DuckingAmount",
+      "display_label": null,
+      "models": [
+        "VIC_ReverbDynBloom"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "DutyCycle",
+      "display_label": "DutyCycle",
+      "models": [
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloTremolo"
+      ],
+      "model_count": 2,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Dwell",
+      "display_label": null,
+      "models": [
+        "HD2_ReverbHxSpring",
+        "HD2_ReverbParticle"
+      ],
+      "model_count": 2,
+      "usage_count": 9
+    },
+    {
+      "parameter": "DynAttack",
+      "display_label": "Dyn Attack",
+      "models": [
+        "HD2_DelayDuckedDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "DynRel",
+      "display_label": "Dyn Release",
+      "models": [
+        "HD2_DelayDuckedDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "DynType",
+      "display_label": "Dyn Type",
+      "models": [
+        "HD2_DelayDuckedDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "EarlyLateBlend",
+      "display_label": null,
+      "models": [
+        "VIC_ReverbDynAmbience"
+      ],
+      "model_count": 1,
+      "usage_count": 22
+    },
+    {
+      "parameter": "EarlyReflections",
+      "display_label": null,
+      "models": [
+        "HD2_Cab1x12DelSol",
+        "HD2_Cab1x12Grammatico5E3",
+        "HD2_Cab1x18DelSol",
+        "HD2_Cab1x18WoodyBlue",
+        "HD2_Cab2x12Interstate",
+        "HD2_Cab2x15Brute",
+        "HD2_Cab4x121960T75",
+        "HD2_Cab4X12CaliV30",
+        "HD2_Cab4x12Greenback20",
+        "HD2_Cab4x12Greenback25",
+        "HD2_Cab4x12WhoWatt100",
+        "HD2_Cab6x10CaliPower",
+        "HD2_Cab8x10SVBeast"
+      ],
+      "model_count": 13,
+      "usage_count": 31
+    },
+    {
+      "parameter": "Effect",
+      "display_label": null,
+      "models": [
+        "HD2_AmpWoodyBlue"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Emphasis",
+      "display_label": "Emphasis",
+      "models": [
+        "HD2_CompressorLAStudioComp"
+      ],
+      "model_count": 1,
+      "usage_count": 30
+    },
+    {
+      "parameter": "Enhance",
+      "display_label": "Enhance",
+      "models": [
+        "HD2_FlangerHarmonicFlanger"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "EQ",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "EQLevel",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "ERLevel",
+      "display_label": null,
+      "models": [
+        "VIC_ReverbDynRoom"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Excursion_Depth",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Fat",
+      "display_label": "Fat",
+      "models": [
+        "HD2_AmpPlacaterDirty",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "FBTone",
+      "display_label": "Feedback Tone",
+      "models": [
+        "HD2_DelayCosmosEcho"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "FcHigh",
+      "display_label": "Fc High",
+      "models": [
+        "HD2_WahChrome",
+        "HD2_WahColorful",
+        "HD2_WahConductor",
+        "HD2_WahFassel",
+        "HD2_WahThroaty",
+        "HD2_WahWeeper"
+      ],
+      "model_count": 6,
+      "usage_count": 20
+    },
+    {
+      "parameter": "FcLow",
+      "display_label": "Fc Low",
+      "models": [
+        "HD2_WahChrome",
+        "HD2_WahColorful",
+        "HD2_WahConductor",
+        "HD2_WahFassel",
+        "HD2_WahThroaty",
+        "HD2_WahWeeper"
+      ],
+      "model_count": 6,
+      "usage_count": 20
+    },
+    {
+      "parameter": "Feedback",
+      "display_label": "Feedback",
+      "models": [
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DL4DigDelay",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_DL4LowResDelay",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_MM4UVibe",
+        "HD2_PhaserDeluxePhaser"
+      ],
+      "model_count": 22,
+      "usage_count": 103
+    },
+    {
+      "parameter": "FeedbackA",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "FeedbackB",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "FeedbackType",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "FETBoost",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGSG100"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Filter",
+      "display_label": "Filter",
+      "models": [
+        "HD2_DistVerminDist",
+        "HD2_DistVitalDist"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "FilterGain",
+      "display_label": "FilterGain",
+      "models": [
+        "HD2_FilterAutoFilter"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "FilterQ",
+      "display_label": "FilterQ",
+      "models": [
+        "HD2_FilterAutoFilter"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "First",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Freq",
+      "display_label": "Freq",
+      "models": [
+        "HD2_FM4AttackSynth",
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4SynthString",
+        "HD2_FM4TronDown"
+      ],
+      "model_count": 6,
+      "usage_count": 7
+    },
+    {
+      "parameter": "FreqDepth",
+      "display_label": "Freq Depth",
+      "models": [
+        "HD2_FilterAutoFilter"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Frequency",
+      "display_label": "Frequency",
+      "models": [
+        "HD2_AppDSPFlowSplitXOver",
+        "HD2_FilterAutoFilter",
+        "HD2_FilterMysterFilter",
+        "HD2_RingModulatorAMRingMod"
+      ],
+      "model_count": 4,
+      "usage_count": 11
+    },
+    {
+      "parameter": "Fuzz",
+      "display_label": "Fuzz",
+      "models": [
+        "HD2_DistArbitratorFuzz",
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 2,
+      "usage_count": 9
+    },
+    {
+      "parameter": "FuzzGain",
+      "display_label": "Fuzz Gain",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "FuzzLevel",
+      "display_label": "FuzzLevel",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "FuzzOct",
+      "display_label": "Fuzz Oct",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "FuzzTone",
+      "display_label": "Fuzz Tone",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "FX Level",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "gain",
+      "display_label": null,
+      "models": [
+        "HelixStomp_AppDSPFlowOutputMain",
+        "HelixStomp_AppDSPFlowOutputSend"
+      ],
+      "model_count": 2,
+      "usage_count": 264
+    },
+    {
+      "parameter": "Gain",
+      "display_label": "Gain",
+      "models": [
+        "HD2_AmpAguaSledge",
+        "HD2_AmpDelSol300",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpMandarinBass200",
+        "HD2_CompressorLAStudioComp",
+        "HD2_CompressorRochesterComp",
+        "HD2_DistBitcrusher",
+        "HD2_DistCompulsiveDrive",
+        "HD2_DistDhyanaDrive",
+        "HD2_DistHeirApparent",
+        "HD2_DistKWB",
+        "HD2_DistMinotaur",
+        "HD2_DistPillars",
+        "HD2_DistScream808",
+        "HD2_DistTeemah",
+        "HD2_DistTopSecretOD",
+        "HD2_DistValveDriver",
+        "HD2_DistVerminDist",
+        "HD2_DistVitalDist",
+        "HD2_FilterMutantFilter",
+        "HD2_VolPanGain",
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 23,
+      "usage_count": 99
+    },
+    {
+      "parameter": "GainMod",
+      "display_label": null,
+      "models": [
+        "HD2_DistHeirApparent"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Gate",
+      "display_label": "Gate",
+      "models": [
+        "HD2_DistHorizonDrive",
+        "HD2_DistIndustrialFuzz"
+      ],
+      "model_count": 2,
+      "usage_count": 7
+    },
+    {
+      "parameter": "Gate Range",
+      "display_label": null,
+      "models": [
+        "HD2_GateHorizonGate"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Gate_Range",
+      "display_label": null,
+      "models": [
+        "HD2_DistHorizonDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Grunt",
+      "display_label": "Grunt",
+      "models": [
+        "HD2_DistObsidian7000"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Harmonic",
+      "display_label": "Harmonic",
+      "models": [
+        "HD2_FlangerHarmonicFlanger"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "HBE",
+      "display_label": "HBE",
+      "models": [
+        "HD2_AmpPlacaterDirty",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Headroom",
+      "display_label": "Headroom",
+      "models": [
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayCrissCross",
+        "HD2_DelayElephantMan",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_VibratoBubbleVibrato"
+      ],
+      "model_count": 14,
+      "usage_count": 84
+    },
+    {
+      "parameter": "Heel",
+      "display_label": "Heel",
+      "models": [
+        "HD2_PitchPitchWham"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "HeelShift",
+      "display_label": null,
+      "models": [
+        "L6SPB_PolyWham"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Hi Pass",
+      "display_label": null,
+      "models": [
+        "HD2_PreampVintagePre"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "High",
+      "display_label": null,
+      "models": [
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "High Cut",
+      "display_label": null,
+      "models": [
+        "HD2_Cab8x10SVBeast"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "highCut",
+      "display_label": "High Cut",
+      "models": [
+        "HD2_LooperOneSwitch"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "HighCut",
+      "display_label": "High Cut",
+      "models": [
+        "HD2_Cab1x12DelSol",
+        "HD2_Cab1x12Grammatico5E3",
+        "HD2_Cab1x18DelSol",
+        "HD2_Cab1x18WoodyBlue",
+        "HD2_Cab2x12Interstate",
+        "HD2_Cab2x15Brute",
+        "HD2_Cab4x121960T75",
+        "HD2_Cab4X12CaliV30",
+        "HD2_Cab4x12Greenback20",
+        "HD2_Cab4x12Greenback25",
+        "HD2_Cab4x12WhoWatt100",
+        "HD2_Cab6x10CaliPower",
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DistBitcrusher",
+        "HD2_EQLowCutHighCut",
+        "HD2_EQParametric",
+        "HD2_RetroReel",
+        "HD2_Reverb63Spring",
+        "HD2_ReverbCave",
+        "HD2_ReverbChamber",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbEcho",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbHall",
+        "HD2_ReverbHxSpring",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbOcto",
+        "HD2_ReverbPlate",
+        "HD2_ReverbRoom",
+        "HD2_ReverbSearchlights",
+        "HD2_ReverbSpring",
+        "VIC_DynPlate",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 83,
+      "usage_count": 282
+    },
+    {
+      "parameter": "HighFreq",
+      "display_label": "High Frequency",
+      "models": [
+        "HD2_EQLowShelfHighShelf",
+        "HD2_EQParametric"
+      ],
+      "model_count": 2,
+      "usage_count": 18
+    },
+    {
+      "parameter": "HighGain",
+      "display_label": "High Gain",
+      "models": [
+        "HD2_EQLowShelfHighShelf",
+        "HD2_EQParametric",
+        "HD2_EQSimple3Band"
+      ],
+      "model_count": 3,
+      "usage_count": 26
+    },
+    {
+      "parameter": "HighMid",
+      "display_label": null,
+      "models": [
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpTucknGo"
+      ],
+      "model_count": 3,
+      "usage_count": 3
+    },
+    {
+      "parameter": "HighQ",
+      "display_label": "High Q",
+      "models": [
+        "HD2_EQParametric"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "HiMid",
+      "display_label": "High Mid",
+      "models": [
+        "HD2_DistObsidian7000"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "HiMidFreq",
+      "display_label": "High Mid Freq",
+      "models": [
+        "HD2_DistObsidian7000"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "HoldTime",
+      "display_label": "Hold Time",
+      "models": [
+        "HD2_DistBitcrusher",
+        "HD2_GateHardGate"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "HP Filter",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Hum",
+      "display_label": null,
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCartographer",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_AmpWoodyBlue"
+      ],
+      "model_count": 40,
+      "usage_count": 59
+    },
+    {
+      "parameter": "HumSwitch",
+      "display_label": null,
+      "models": [
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Oblivion"
+      ],
+      "model_count": 3,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Input",
+      "display_label": null,
+      "models": [
+        "HD2_PreampVintagePre"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Input Pad",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "InputType",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBrit2203"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Intensity",
+      "display_label": "Intensity",
+      "models": [
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_ReverbOcto",
+        "HD2_ReverbSearchlights",
+        "HD2_Tremolo60sBiasTrem",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloOpticalTrem",
+        "HD2_TremoloTremolo"
+      ],
+      "model_count": 7,
+      "usage_count": 23
+    },
+    {
+      "parameter": "Interval1",
+      "display_label": "Interval 1",
+      "models": [
+        "HD2_DelayPitch",
+        "HD2_PitchDualPitch",
+        "HD2_PitchSimplePitch"
+      ],
+      "model_count": 3,
+      "usage_count": 18
+    },
+    {
+      "parameter": "Interval2",
+      "display_label": "Interval 2",
+      "models": [
+        "HD2_PitchDualPitch"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "IntervalVoice1",
+      "display_label": "Interval Voice 1",
+      "models": [
+        "HD2_DelayHarmonyDelay",
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "IntervalVoice2",
+      "display_label": "Interval Voice 2",
+      "models": [
+        "HD2_DelayHarmonyDelay",
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "JazzRock",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGSG100"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Key",
+      "display_label": "Key",
+      "models": [
+        "HD2_DelayHarmonyDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "KeyVoice1",
+      "display_label": "Key Voice 1",
+      "models": [
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "KeyVoice2",
+      "display_label": "Key Voice 2",
+      "models": [
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Knee",
+      "display_label": "Knee",
+      "models": [
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorRochesterComp"
+      ],
+      "model_count": 2,
+      "usage_count": 37
+    },
+    {
+      "parameter": "LampBias",
+      "display_label": "Lamp Bias",
+      "models": [
+        "HD2_PhaserUbiquitousVibe"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Last",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Late Dry",
+      "display_label": null,
+      "models": [
+        "HD2_ReverbNonLinear"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Left",
+      "display_label": "Left",
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Left Time",
+      "display_label": "Left Time",
+      "models": [
+        "HD2_DelayDualDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "LeftBoost",
+      "display_label": "Left Boost",
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "LeftFeedback",
+      "display_label": "Left Feedback",
+      "models": [
+        "HD2_DelayDualDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Level",
+      "display_label": "Level",
+      "models": [
+        "HD2_AppDSPFlowJoin",
+        "HD2_Cab1x12DelSol",
+        "HD2_Cab1x12Grammatico5E3",
+        "HD2_Cab1x18DelSol",
+        "HD2_Cab1x18WoodyBlue",
+        "HD2_Cab2x12Interstate",
+        "HD2_Cab2x15Brute",
+        "HD2_Cab4x121960T75",
+        "HD2_Cab4X12CaliV30",
+        "HD2_Cab4x12Greenback20",
+        "HD2_Cab4x12Greenback25",
+        "HD2_Cab4x12WhoWatt100",
+        "HD2_Cab6x10CaliPower",
+        "HD2_Cab8x10SVBeast",
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan",
+        "HD2_Chorus",
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_ChorusTrinityChorus",
+        "HD2_CompressorAutoSwell",
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorKinkyComp",
+        "HD2_CompressorLAStudioComp",
+        "HD2_CompressorOptoComp",
+        "HD2_CompressorRedSqueeze",
+        "HD2_CompressorRochesterComp",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DistAmpegScramblerOD",
+        "HD2_DistArbitratorFuzz",
+        "HD2_DistBitcrusher",
+        "HD2_DistCompulsiveDrive",
+        "HD2_DistDeezOneMod",
+        "HD2_DistDeezOneVintage",
+        "HD2_DistDerangedMaster",
+        "HD2_DistDhyanaDrive",
+        "HD2_DistHeirApparent",
+        "HD2_DistHorizonDrive",
+        "HD2_DistIndustrialFuzz",
+        "HD2_DistKWB",
+        "HD2_DistMinotaur",
+        "HD2_DistObsidian7000",
+        "HD2_DistPillars",
+        "HD2_DistPrizeDrive",
+        "HD2_DistRamsHead",
+        "HD2_DistScream808",
+        "HD2_DistStuporOD",
+        "HD2_DistTeemah",
+        "HD2_DistThrifterFuzz",
+        "HD2_DistTopSecretOD",
+        "HD2_DistValveDriver",
+        "HD2_DistVerminDist",
+        "HD2_DistVitalDist",
+        "HD2_DL4DigDelay",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_DL4LowResDelay",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_DM4BassOctaver",
+        "HD2_DM4TubeComp",
+        "HD2_EQGraphic10Band",
+        "HD2_EQLowCutHighCut",
+        "HD2_EQLowShelfHighShelf",
+        "HD2_EQParametric",
+        "HD2_EQSimple3Band",
+        "HD2_FilterAutoFilter",
+        "HD2_FilterMutantFilter",
+        "HD2_FilterMysterFilter",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_FM4AttackSynth",
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4SynthString",
+        "HD2_FM4TronDown",
+        "HD2_GateHardGate",
+        "HD2_GateHorizonGate",
+        "HD2_GateNoiseGate",
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4ScriptPhase",
+        "HD2_MM4UVibe",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_PhaserScriptModPhase",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_PitchDualPitch",
+        "HD2_PitchPitchWham",
+        "HD2_PitchSimplePitch",
+        "HD2_PitchTwinHarmony",
+        "HD2_RetroReel",
+        "HD2_Reverb63Spring",
+        "HD2_ReverbCave",
+        "HD2_ReverbChamber",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbEcho",
+        "HD2_ReverbGanymede",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbHall",
+        "HD2_ReverbHxSpring",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbOcto",
+        "HD2_ReverbParticle",
+        "HD2_ReverbPlate",
+        "HD2_ReverbPlateaux",
+        "HD2_ReverbRoom",
+        "HD2_ReverbSearchlights",
+        "HD2_ReverbSpring",
+        "HD2_RingModulatorAMRingMod",
+        "HD2_Synth3NoteGenerator",
+        "HD2_Tremolo60sBiasTrem",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloOpticalTrem",
+        "HD2_TremoloPattern",
+        "HD2_TremoloTremolo",
+        "HD2_VibratoBubbleVibrato",
+        "HD2_WahChrome",
+        "HD2_WahColorful",
+        "HD2_WahConductor",
+        "HD2_WahFassel",
+        "HD2_WahTeardrop310",
+        "HD2_WahThroaty",
+        "HD2_WahUKWah846",
+        "HD2_WahWeeper",
+        "L6SPB_PolyWham",
+        "Line6BronzeMaster",
+        "VIC_DelayStutterEdit",
+        "VIC_DynPlate",
+        "VIC_PitchTwelveString",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 186,
+      "usage_count": 851
+    },
+    {
+      "parameter": "LevelRootVoice",
+      "display_label": "Level Root Voice",
+      "models": [
+        "HD2_DelayHarmonyDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "LevelVoice1",
+      "display_label": "Level Voice 1",
+      "models": [
+        "HD2_DelayHarmonyDelay",
+        "HD2_PitchDualPitch",
+        "HD2_PitchSimplePitch",
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 4,
+      "usage_count": 15
+    },
+    {
+      "parameter": "LevelVoice2",
+      "display_label": "Level Voice 2",
+      "models": [
+        "HD2_DelayHarmonyDelay",
+        "HD2_PitchDualPitch",
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 3,
+      "usage_count": 3
+    },
+    {
+      "parameter": "LFO",
+      "display_label": "LFO",
+      "models": [
+        "HD2_RingModulatorAMRingMod"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "LFORate",
+      "display_label": "LFO Rate",
+      "models": [
+        "HD2_RingModulatorAMRingMod"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "LFOShape",
+      "display_label": "LFO Shape",
+      "models": [
+        "HD2_RingModulatorAMRingMod"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Limiter",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBusyOneCh1"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "LoMid",
+      "display_label": "Lo Mid",
+      "models": [
+        "HD2_DistObsidian7000"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "LoMidFreq",
+      "display_label": "Low Mid Frequncy",
+      "models": [
+        "HD2_DistObsidian7000"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Low",
+      "display_label": null,
+      "models": [
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Low Cut",
+      "display_label": null,
+      "models": [
+        "HD2_Cab2x12Interstate",
+        "HD2_DistRegalBassDI"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Low Pass",
+      "display_label": null,
+      "models": [
+        "HD2_PreampVintagePre"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "lowCut",
+      "display_label": null,
+      "models": [
+        "HD2_LooperOneSwitch"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "LowCut",
+      "display_label": "Low Cut",
+      "models": [
+        "HD2_Cab1x12DelSol",
+        "HD2_Cab1x12Grammatico5E3",
+        "HD2_Cab1x18DelSol",
+        "HD2_Cab1x18WoodyBlue",
+        "HD2_Cab2x15Brute",
+        "HD2_Cab4x121960T75",
+        "HD2_Cab4X12CaliV30",
+        "HD2_Cab4x12Greenback20",
+        "HD2_Cab4x12Greenback25",
+        "HD2_Cab4x12WhoWatt100",
+        "HD2_Cab6x10CaliPower",
+        "HD2_Cab8x10SVBeast",
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DistBitcrusher",
+        "HD2_EQLowCutHighCut",
+        "HD2_EQParametric",
+        "HD2_RetroReel",
+        "HD2_Reverb63Spring",
+        "HD2_ReverbCave",
+        "HD2_ReverbChamber",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbEcho",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbHall",
+        "HD2_ReverbHxSpring",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbOcto",
+        "HD2_ReverbPlate",
+        "HD2_ReverbRoom",
+        "HD2_ReverbSearchlights",
+        "HD2_ReverbSpring",
+        "VIC_DynPlate",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 83,
+      "usage_count": 282
+    },
+    {
+      "parameter": "LowFreq",
+      "display_label": "Low Frequency",
+      "models": [
+        "HD2_EQLowShelfHighShelf",
+        "HD2_EQParametric"
+      ],
+      "model_count": 2,
+      "usage_count": 18
+    },
+    {
+      "parameter": "LowGain",
+      "display_label": "Low Gain",
+      "models": [
+        "HD2_EQLowShelfHighShelf",
+        "HD2_EQParametric",
+        "HD2_EQSimple3Band"
+      ],
+      "model_count": 3,
+      "usage_count": 26
+    },
+    {
+      "parameter": "LowMid",
+      "display_label": null,
+      "models": [
+        "HD2_AmpTucknGo"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "LowQ",
+      "display_label": "Low Q",
+      "models": [
+        "HD2_EQParametric"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "LP Filter",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "LPHP",
+      "display_label": "LPHP",
+      "models": [
+        "HD2_DistCompulsiveDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Manual",
+      "display_label": "Manual",
+      "models": [
+        "HD2_ChorusTrinityChorus",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger"
+      ],
+      "model_count": 3,
+      "usage_count": 12
+    },
+    {
+      "parameter": "Master",
+      "display_label": "Master",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpAgua51",
+        "HD2_AmpAguaSledge",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDelSol300",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_AmpWoodyBlue",
+        "HD2_DistObsidian7000",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 55,
+      "usage_count": 87
+    },
+    {
+      "parameter": "MatrFreq",
+      "display_label": null,
+      "models": [
+        "VIC_DynPlate",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom"
+      ],
+      "model_count": 3,
+      "usage_count": 16
+    },
+    {
+      "parameter": "Mic",
+      "display_label": null,
+      "models": [
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan"
+      ],
+      "model_count": 39,
+      "usage_count": 106
+    },
+    {
+      "parameter": "MicLine",
+      "display_label": null,
+      "models": [
+        "HD2_PreampVintagePre"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Mid",
+      "display_label": "Mid",
+      "models": [
+        "HD2_AmpAgua51",
+        "HD2_AmpAguaSledge",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_DM4BuzzSaw",
+        "HD2_DM4FacialFuzz",
+        "HD2_DM4Overdrive",
+        "HD2_DM4TubeDrive",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 52,
+      "usage_count": 81
+    },
+    {
+      "parameter": "Mid Freq",
+      "display_label": null,
+      "models": [
+        "HD2_AmpAguaSledge"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Middle",
+      "display_label": null,
+      "models": [
+        "HD2_AmpMandarinBass200"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "MidFreq",
+      "display_label": "Mid Frequency",
+      "models": [
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_EQParametric",
+        "HD2_EQSimple3Band"
+      ],
+      "model_count": 5,
+      "usage_count": 30
+    },
+    {
+      "parameter": "MidGain",
+      "display_label": "Mid Gain",
+      "models": [
+        "HD2_EQParametric",
+        "HD2_EQSimple3Band"
+      ],
+      "model_count": 2,
+      "usage_count": 24
+    },
+    {
+      "parameter": "MidQ",
+      "display_label": "Mid Q",
+      "models": [
+        "HD2_EQParametric"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "MidSwitch",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGSG100"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Mix",
+      "display_label": "Mix",
+      "models": [
+        "HD2_Chorus",
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_ChorusTrinityChorus",
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorKinkyComp",
+        "HD2_CompressorLAStudioComp",
+        "HD2_CompressorRedSqueeze",
+        "HD2_CompressorRochesterComp",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DistBitcrusher",
+        "HD2_DL4DigDelay",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_DL4LowResDelay",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_FilterAutoFilter",
+        "HD2_FilterMutantFilter",
+        "HD2_FilterMysterFilter",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_FM4AttackSynth",
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4SynthString",
+        "HD2_FM4TronDown",
+        "HD2_FXLoopMono1",
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4UVibe",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_PhaserScriptModPhase",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_PitchDualPitch",
+        "HD2_PitchPitchWham",
+        "HD2_PitchSimplePitch",
+        "HD2_PitchTwinHarmony",
+        "HD2_Reverb63Spring",
+        "HD2_ReverbCave",
+        "HD2_ReverbChamber",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbEcho",
+        "HD2_ReverbGanymede",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbHall",
+        "HD2_ReverbHxSpring",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbOcto",
+        "HD2_ReverbParticle",
+        "HD2_ReverbPlate",
+        "HD2_ReverbPlateaux",
+        "HD2_ReverbRoom",
+        "HD2_ReverbSearchlights",
+        "HD2_ReverbSpring",
+        "HD2_RingModulatorAMRingMod",
+        "HD2_TremoloHarmonic",
+        "HD2_VibratoBubbleVibrato",
+        "HD2_WahChrome",
+        "HD2_WahColorful",
+        "HD2_WahConductor",
+        "HD2_WahFassel",
+        "HD2_WahTeardrop310",
+        "HD2_WahThroaty",
+        "HD2_WahUKWah846",
+        "HD2_WahWeeper",
+        "L6SPB_PolyWham",
+        "VIC_DynPlate",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynBloom",
+        "VIC_ReverbDynRoom",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 87,
+      "usage_count": 415
+    },
+    {
+      "parameter": "MixL",
+      "display_label": "Mix Left",
+      "models": [
+        "HD2_DelayDualDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "MixR",
+      "display_label": "Mix Right",
+      "models": [
+        "HD2_DelayDualDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "mixture",
+      "display_label": null,
+      "models": [
+        "Line6BronzeMaster"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Mod",
+      "display_label": null,
+      "models": [
+        "HD2_ReverbNonLinear"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Mod Mix",
+      "display_label": "Mod Mix",
+      "models": [
+        "HD2_ReverbGlitz"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "ModDepth",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Mode",
+      "display_label": "Mode",
+      "models": [
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_ChorusTrinityChorus",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayElephantMan",
+        "HD2_DelayMultiPass",
+        "HD2_DistPillars",
+        "HD2_FilterAutoFilter",
+        "HD2_FilterMutantFilter",
+        "HD2_GateHorizonGate",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_Tremolo60sBiasTrem"
+      ],
+      "model_count": 13,
+      "usage_count": 51
+    },
+    {
+      "parameter": "ModRate",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Modulation",
+      "display_label": "Modulation",
+      "models": [
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbGanymede",
+        "HD2_ReverbPlateaux",
+        "HD2_ReverbSearchlights"
+      ],
+      "model_count": 4,
+      "usage_count": 16
+    },
+    {
+      "parameter": "ModulationMode",
+      "display_label": "Modulation Mode",
+      "models": [
+        "HD2_DelayDualDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayReverseDelay"
+      ],
+      "model_count": 3,
+      "usage_count": 10
+    },
+    {
+      "parameter": "Motion",
+      "display_label": null,
+      "models": [
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "NFB",
+      "display_label": null,
+      "models": [
+        "HD2_AmpLine6Elmsley"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Noise",
+      "display_label": "Noise",
+      "models": [
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayElephantMan"
+      ],
+      "model_count": 3,
+      "usage_count": 19
+    },
+    {
+      "parameter": "noiseGate",
+      "display_label": null,
+      "models": [
+        "HelixStomp_AppDSPFlowInput"
+      ],
+      "model_count": 1,
+      "usage_count": 264
+    },
+    {
+      "parameter": "Norm Drive",
+      "display_label": null,
+      "models": [
+        "HD2_AmpUSDripmanNorm"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Normal",
+      "display_label": "Normal",
+      "models": [
+        "HD2_DM4BassOctaver"
+      ],
+      "model_count": 1,
+      "usage_count": 15
+    },
+    {
+      "parameter": "Notch Freq",
+      "display_label": "Notch Freq",
+      "models": [
+        "HD2_DistThrifterFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Notch Gain",
+      "display_label": "Notch Gain",
+      "models": [
+        "HD2_DistThrifterFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "NrmDrive",
+      "display_label": null,
+      "models": [
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpMoonJump"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Octave",
+      "display_label": "Octave",
+      "models": [
+        "HD2_DistVitalDist",
+        "HD2_DM4BassOctaver"
+      ],
+      "model_count": 2,
+      "usage_count": 16
+    },
+    {
+      "parameter": "ODDrive",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGSG100"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "ODGain",
+      "display_label": "OD Gain",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "ODLevel",
+      "display_label": "OD Level",
+      "models": [
+        "HD2_AmpGSG100",
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 2,
+      "usage_count": 10
+    },
+    {
+      "parameter": "ODLowBoost",
+      "display_label": "OD Low Boost",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "ODSwitch",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGSG100"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "ODTone",
+      "display_label": "OD Tone",
+      "models": [
+        "HD2_DistClawthornDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "Offset",
+      "display_label": "Offset",
+      "models": [
+        "HD2_PhaserDeluxePhaser"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "OffsetThresh",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Old_New",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "OnsetThresh",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim",
+        "VIC_PitchTwelveString"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "OpenThreshold",
+      "display_label": "Open Threshold",
+      "models": [
+        "HD2_DistBitcrusher",
+        "HD2_GateHardGate"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Operation",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Osc1Glide",
+      "display_label": "OSC Glide 1",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc1Level",
+      "display_label": "OSC Level 1",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc1Note",
+      "display_label": "OSC Note 1",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc1Octave",
+      "display_label": "OSC Octave 1",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc1Pan",
+      "display_label": "OSC Pan 1",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc1Shape",
+      "display_label": "OSC Shape 1",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc2Glide",
+      "display_label": "OSC Glide 2",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc2Level",
+      "display_label": "OSC Level 2",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc2Note",
+      "display_label": "OSC Note 2",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc2Octave",
+      "display_label": "OSC Octave 2",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc2Pan",
+      "display_label": "OSC Pan 2",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc2Shape",
+      "display_label": "OSC Shape 2",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc3Glide",
+      "display_label": "OSC Glide 3",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc3Level",
+      "display_label": "OSC Level 3",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc3Note",
+      "display_label": "OSC Note 3",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc3Octave",
+      "display_label": "OSC Octave 3",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc3Pan",
+      "display_label": "OSC Pan 3",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Osc3Shape",
+      "display_label": "OSC Shape 3",
+      "models": [
+        "HD2_Synth3NoteGenerator"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Oscillator",
+      "display_label": "Oscillator",
+      "models": [
+        "HD2_DistIndustrialFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Output",
+      "display_label": "Output",
+      "models": [
+        "HD2_DM4BuzzSaw",
+        "HD2_DM4FacialFuzz",
+        "HD2_DM4Overdrive",
+        "HD2_DM4Screamer",
+        "HD2_DM4SubOctFuzz",
+        "HD2_DM4TubeDrive",
+        "HD2_PreampVintagePre"
+      ],
+      "model_count": 7,
+      "usage_count": 14
+    },
+    {
+      "parameter": "Overdub",
+      "display_label": "Overdub",
+      "models": [
+        "HD2_LooperOneSwitch"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "PAB",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGSG100"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "pan",
+      "display_label": null,
+      "models": [
+        "HelixStomp_AppDSPFlowOutputMain",
+        "HelixStomp_AppDSPFlowOutputSend"
+      ],
+      "model_count": 2,
+      "usage_count": 264
+    },
+    {
+      "parameter": "Pan",
+      "display_label": "Pan",
+      "models": [
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_8x10SVTAVWithPan"
+      ],
+      "model_count": 23,
+      "usage_count": 80
+    },
+    {
+      "parameter": "PanA",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "PanB",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "PanDry",
+      "display_label": "Pan Dry",
+      "models": [
+        "HD2_PitchDualPitch",
+        "HD2_PitchSimplePitch"
+      ],
+      "model_count": 2,
+      "usage_count": 13
+    },
+    {
+      "parameter": "PanRootVoice",
+      "display_label": "Pan Root Voice",
+      "models": [
+        "HD2_DelayHarmonyDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "PanVoice1",
+      "display_label": "Pan Voice 1",
+      "models": [
+        "HD2_DelayHarmonyDelay",
+        "HD2_PitchDualPitch",
+        "HD2_PitchSimplePitch",
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 4,
+      "usage_count": 15
+    },
+    {
+      "parameter": "PanVoice2",
+      "display_label": "Pan Voice 2",
+      "models": [
+        "HD2_DelayHarmonyDelay",
+        "HD2_PitchDualPitch",
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 3,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Pattern",
+      "display_label": "Pattern",
+      "models": [
+        "HD2_DelayMultiPass"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Peak",
+      "display_label": "Peak",
+      "models": [
+        "HD2_FilterMutantFilter"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "PeakReduction",
+      "display_label": "Peak Reduction",
+      "models": [
+        "HD2_CompressorLAStudioComp"
+      ],
+      "model_count": 1,
+      "usage_count": 30
+    },
+    {
+      "parameter": "Pedal",
+      "display_label": "Pedal Position",
+      "models": [
+        "HD2_PitchPitchWham",
+        "HD2_VolPanVol",
+        "HD2_WahChrome",
+        "HD2_WahColorful",
+        "HD2_WahConductor",
+        "HD2_WahFassel",
+        "HD2_WahTeardrop310",
+        "HD2_WahThroaty",
+        "HD2_WahUKWah846",
+        "HD2_WahWeeper"
+      ],
+      "model_count": 10,
+      "usage_count": 84
+    },
+    {
+      "parameter": "Phase",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Pitch",
+      "display_label": "Pitch",
+      "models": [
+        "HD2_FM4AttackSynth",
+        "HD2_FM4Growler",
+        "HD2_FM4SynthString",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 4,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Pitch1",
+      "display_label": null,
+      "models": [
+        "HD2_ReverbPlateaux"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "Pitch2",
+      "display_label": "Pitch 2",
+      "models": [
+        "HD2_ReverbPlateaux"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "PitchMix",
+      "display_label": "Pitch Mix",
+      "models": [
+        "HD2_ReverbPlateaux"
+      ],
+      "model_count": 1,
+      "usage_count": 7
+    },
+    {
+      "parameter": "Playback",
+      "display_label": "Playback",
+      "models": [
+        "HD2_LooperOneSwitch"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Polarity",
+      "display_label": null,
+      "models": [
+        "HD2_PreampVintagePre"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Position",
+      "display_label": null,
+      "models": [
+        "HD2_CabMicIr_1x10USPrincessWithPan",
+        "HD2_CabMicIr_1x12Epicenter",
+        "HD2_CabMicIr_1x12OpenCast",
+        "HD2_CabMicIr_1x12OpenCastWithPan",
+        "HD2_CabMicIr_1x12USDeluxe",
+        "HD2_CabMicIr_1x12USDeluxeWithPan",
+        "HD2_CabMicIr_1x15AmpegB15",
+        "HD2_CabMicIr_2x12BlueBell",
+        "HD2_CabMicIr_2x12BlueBellWithPan",
+        "HD2_CabMicIr_2x12DoubleC12N",
+        "HD2_CabMicIr_2x12DoubleC12NWithPan",
+        "HD2_CabMicIr_2x12JazzRivet",
+        "HD2_CabMicIr_2x12JazzRivetWithPan",
+        "HD2_CabMicIr_2x12MandarinWithPan",
+        "HD2_CabMicIr_2x12MatchH30WithPan",
+        "HD2_CabMicIr_2x12SilverBellWithPan",
+        "HD2_CabMicIr_2x15BruteWithPan",
+        "HD2_CabMicIr_2x15USDripman",
+        "HD2_CabMicIr_2x15USDripmanWithPan",
+        "HD2_CabMicIr_4x10GardenWithPan",
+        "HD2_CabMicIr_4x10USSuper",
+        "HD2_CabMicIr_4x121960AT75",
+        "HD2_CabMicIr_4x121960AT75WithPan",
+        "HD2_CabMicIr_4x12BlackbackH30WithPan",
+        "HD2_CabMicIr_4x12CaliV30",
+        "HD2_CabMicIr_4x12CaliV30WithPan",
+        "HD2_CabMicIr_4x12Greenback25",
+        "HD2_CabMicIr_4x12Greenback25WithPan",
+        "HD2_CabMicIr_4x12Greenback30",
+        "HD2_CabMicIr_4x12Greenback30WithPan",
+        "HD2_CabMicIr_4x12MandarinWithPan",
+        "HD2_CabMicIr_4x12MOONT75WithPan",
+        "HD2_CabMicIr_4x12UberT75WithPan",
+        "HD2_CabMicIr_4x12UberV30",
+        "HD2_CabMicIr_4x12UberV30WithPan",
+        "HD2_CabMicIr_4x12XXLV30WithPan",
+        "HD2_CabMicIr_6x10CaliPower",
+        "HD2_CabMicIr_8x10SVTAV",
+        "HD2_CabMicIr_8x10SVTAVWithPan",
+        "L6SPB_PolyWham"
+      ],
+      "model_count": 40,
+      "usage_count": 108
+    },
+    {
+      "parameter": "PostGain",
+      "display_label": null,
+      "models": [
+        "HD2_AmpPVVitriolLead"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Predelay",
+      "display_label": "Pre-Delay",
+      "models": [
+        "HD2_Chorus",
+        "HD2_Reverb63Spring",
+        "HD2_ReverbCave",
+        "HD2_ReverbChamber",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbEcho",
+        "HD2_ReverbGanymede",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbHall",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbPlate",
+        "HD2_ReverbPlateaux",
+        "HD2_ReverbRoom",
+        "HD2_ReverbSearchlights",
+        "HD2_ReverbSpring",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 16,
+      "usage_count": 64
+    },
+    {
+      "parameter": "PreDelay",
+      "display_label": null,
+      "models": [
+        "VIC_DynPlate",
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbDynRoom"
+      ],
+      "model_count": 3,
+      "usage_count": 34
+    },
+    {
+      "parameter": "PreEQ_Brt",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "PreGain",
+      "display_label": null,
+      "models": [
+        "HD2_AmpPVVitriolLead"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Presence",
+      "display_label": "Presence",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_DistHeirApparent"
+      ],
+      "model_count": 44,
+      "usage_count": 72
+    },
+    {
+      "parameter": "Preset",
+      "display_label": "Preset",
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "PullDiode",
+      "display_label": "Pull Diode",
+      "models": [
+        "HD2_DistKWB"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "PushDiode",
+      "display_label": "Push Diode",
+      "models": [
+        "HD2_DistKWB"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Q",
+      "display_label": "Q",
+      "models": [
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4TronDown"
+      ],
+      "model_count": 4,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Ramp",
+      "display_label": "Ramp",
+      "models": [
+        "HD2_DelayCosmosEcho",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 2,
+      "usage_count": 7
+    },
+    {
+      "parameter": "Range",
+      "display_label": "Range",
+      "models": [
+        "HD2_FilterMutantFilter",
+        "HD2_FM4TronDown"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Rate",
+      "display_label": "Rate",
+      "models": [
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_ChorusTrinityChorus",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_PhaserScriptModPhase",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_ReverbDoubleTank",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbNonLinear"
+      ],
+      "model_count": 14,
+      "usage_count": 55
+    },
+    {
+      "parameter": "Ratio",
+      "display_label": "Ratio",
+      "models": [
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorRochesterComp"
+      ],
+      "model_count": 2,
+      "usage_count": 37
+    },
+    {
+      "parameter": "Reference",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Regen",
+      "display_label": "Regen",
+      "models": [
+        "HD2_FlangerGrayFlanger"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Rel Offset",
+      "display_label": "Release Offset",
+      "models": [
+        "HD2_CompressorAutoSwell"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Release",
+      "display_label": "Release",
+      "models": [
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorKinkyComp",
+        "HD2_CompressorOptoComp",
+        "HD2_CompressorRochesterComp",
+        "HD2_FilterMysterFilter"
+      ],
+      "model_count": 5,
+      "usage_count": 41
+    },
+    {
+      "parameter": "ReleaseTime",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Res",
+      "display_label": "Res",
+      "models": [
+        "HD2_DL4LowResDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Resonance",
+      "display_label": "Resonance",
+      "models": [
+        "HD2_AmpPVPanama",
+        "HD2_FilterMysterFilter"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Retrigger",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Return",
+      "display_label": "Return",
+      "models": [
+        "HD2_FXLoopMono1"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Reverse",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowSplitXOver"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Right",
+      "display_label": "Right",
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "Right Time",
+      "display_label": "Right Time",
+      "models": [
+        "HD2_DelayDualDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "RightBoost",
+      "display_label": "Right Boost",
+      "models": [
+        "HD2_ChorusTrinityChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "RightFeedback",
+      "display_label": "Right Feedback",
+      "models": [
+        "HD2_DelayDualDelay"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Ripple",
+      "display_label": "Ripple",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100"
+      ],
+      "model_count": 45,
+      "usage_count": 71
+    },
+    {
+      "parameter": "RiseTime",
+      "display_label": "Rise Time",
+      "models": [
+        "HD2_VibratoBubbleVibrato",
+        "VIC_ReverbDynBloom"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "RiseTimeSwitch",
+      "display_label": "Rise Time Switch",
+      "models": [
+        "HD2_Synth3NoteGenerator",
+        "HD2_VibratoBubbleVibrato"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "RoomSize",
+      "display_label": null,
+      "models": [
+        "VIC_ReverbDynAmbience",
+        "VIC_ReverbRotating"
+      ],
+      "model_count": 2,
+      "usage_count": 27
+    },
+    {
+      "parameter": "RouteTo",
+      "display_label": null,
+      "models": [
+        "HD2_AppDSPFlowSplitAB"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Sag",
+      "display_label": "Sag",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpEVPanamaBlue",
+        "HD2_AmpEVPanamaRed",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 51,
+      "usage_count": 77
+    },
+    {
+      "parameter": "SampleRate",
+      "display_label": "Samplerate",
+      "models": [
+        "HD2_DelayCrissCross",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DistBitcrusher"
+      ],
+      "model_count": 4,
+      "usage_count": 14
+    },
+    {
+      "parameter": "Saturation",
+      "display_label": "Saturation",
+      "models": [
+        "HD2_AmpPlacaterDirty",
+        "HD2_PreampPlacaterDirty",
+        "HD2_RetroReel"
+      ],
+      "model_count": 3,
+      "usage_count": 14
+    },
+    {
+      "parameter": "Scale",
+      "display_label": "Scale",
+      "models": [
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2"
+      ],
+      "model_count": 12,
+      "usage_count": 86
+    },
+    {
+      "parameter": "ScaleVoice1",
+      "display_label": "Scale Voice 1",
+      "models": [
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "ScaleVoice2",
+      "display_label": "Scale Voice 2",
+      "models": [
+        "HD2_PitchTwinHarmony"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Send",
+      "display_label": "Send",
+      "models": [
+        "HD2_FXLoopMono1",
+        "HD2_SendMono1"
+      ],
+      "model_count": 2,
+      "usage_count": 13
+    },
+    {
+      "parameter": "Sens",
+      "display_label": "Sensitivity",
+      "models": [
+        "HD2_FilterAutoFilter"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Sensitivity",
+      "display_label": "Sensitivity",
+      "models": [
+        "HD2_CompressorKinkyComp",
+        "HD2_CompressorRedSqueeze",
+        "HD2_DelayDoubleDouble",
+        "HD2_FilterMysterFilter",
+        "HD2_GateHorizonGate"
+      ],
+      "model_count": 5,
+      "usage_count": 15
+    },
+    {
+      "parameter": "Shape",
+      "display_label": "Shape",
+      "models": [
+        "HD2_DelayCrissCross",
+        "HD2_MM4OptoTremolo",
+        "HD2_ReverbNonLinear"
+      ],
+      "model_count": 3,
+      "usage_count": 3
+    },
+    {
+      "parameter": "SilenceThresh",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Slop",
+      "display_label": "Slop",
+      "models": [
+        "HD2_DelayDoubleDouble"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Source",
+      "display_label": "Source",
+      "models": [
+        "HD2_DelayDoubleDouble"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Spectrum",
+      "display_label": null,
+      "models": [
+        "HD2_DistPrizeDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Speed",
+      "display_label": "Speed",
+      "models": [
+        "HD2_Chorus",
+        "HD2_DelayDualDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayReverseDelay",
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4SynthString",
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4ScriptPhase",
+        "HD2_MM4UVibe",
+        "HD2_ReverbSearchlights",
+        "HD2_Tremolo60sBiasTrem",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloOpticalTrem",
+        "HD2_TremoloPattern",
+        "HD2_TremoloTremolo",
+        "HD2_VibratoBubbleVibrato",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 19,
+      "usage_count": 42
+    },
+    {
+      "parameter": "Splice",
+      "display_label": "Splice",
+      "models": [
+        "HD2_DelayCosmosEcho"
+      ],
+      "model_count": 1,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Spread",
+      "display_label": "Spread",
+      "models": [
+        "HD2_Chorus",
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayDualDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayPingPong",
+        "HD2_DelayReverseDelay",
+        "HD2_DelayTransistorTape",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_PhaserScriptModPhase",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_ReverbNonLinear",
+        "HD2_ReverbSearchlights",
+        "HD2_Tremolo60sBiasTrem",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloOpticalTrem",
+        "HD2_TremoloPattern",
+        "HD2_TremoloTremolo",
+        "HD2_VibratoBubbleVibrato"
+      ],
+      "model_count": 25,
+      "usage_count": 115
+    },
+    {
+      "parameter": "Spring Count",
+      "display_label": null,
+      "models": [
+        "HD2_ReverbHxSpring"
+      ],
+      "model_count": 1,
+      "usage_count": 4
+    },
+    {
+      "parameter": "SSwitch",
+      "display_label": "SSwitch",
+      "models": [
+        "HD2_AmpPlacaterDirty",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 2,
+      "usage_count": 5
+    },
+    {
+      "parameter": "Stability",
+      "display_label": "Stability",
+      "models": [
+        "HD2_DistIndustrialFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Stages",
+      "display_label": "Stages",
+      "models": [
+        "HD2_PhaserDeluxePhaser"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Step1",
+      "display_label": "Step 1",
+      "models": [
+        "HD2_TremoloPattern"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Step2",
+      "display_label": "Step 2",
+      "models": [
+        "HD2_TremoloPattern"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Step3",
+      "display_label": "Step 3",
+      "models": [
+        "HD2_TremoloPattern"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Step4",
+      "display_label": "Step 4",
+      "models": [
+        "HD2_TremoloPattern"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Steps",
+      "display_label": "Steps",
+      "models": [
+        "HD2_FM4Seeker",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Stereo",
+      "display_label": null,
+      "models": [
+        "HD2_Chorus70sChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "Structure",
+      "display_label": null,
+      "models": [
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Sub",
+      "display_label": "Sub",
+      "models": [
+        "HD2_DM4SubOctFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Sustain",
+      "display_label": "Sustain",
+      "models": [
+        "HD2_DistRamsHead"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "SyncSelect1",
+      "display_label": "Sync Select 1",
+      "models": [
+        "HD2_Chorus",
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_ChorusTrinityChorus",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DL4DigDelay",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_DL4LowResDelay",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4SynthString",
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4ScriptPhase",
+        "HD2_MM4UVibe",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_PhaserScriptModPhase",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbNonLinear",
+        "HD2_RingModulatorAMRingMod",
+        "HD2_Tremolo60sBiasTrem",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloOpticalTrem",
+        "HD2_TremoloPattern",
+        "HD2_TremoloTremolo",
+        "HD2_VibratoBubbleVibrato",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 49,
+      "usage_count": 183
+    },
+    {
+      "parameter": "SyncSelect2",
+      "display_label": "Sync Select 2",
+      "models": [
+        "HD2_Chorus70sChorus",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_ReverbNonLinear",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 5,
+      "usage_count": 23
+    },
+    {
+      "parameter": "Tap1Delay",
+      "display_label": "Tap Delay 1",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap1Level",
+      "display_label": "Tap Level 1",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap1Pan",
+      "display_label": "Tap Pan 1",
+      "models": [
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Tap2Delay",
+      "display_label": "Tap Delay 2",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap2Level",
+      "display_label": "Tap Level 2",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap2Pan",
+      "display_label": "Tap Pan 2",
+      "models": [
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Tap3Delay",
+      "display_label": "Tap Delay 3",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap3Level",
+      "display_label": "Tap Level 3",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap3Pan",
+      "display_label": "Tap Pan 3",
+      "models": [
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Tap4Delay",
+      "display_label": "Tap Delay 4",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap4Level",
+      "display_label": "Tap Level 4",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap4Pan",
+      "display_label": "Tap Pan 4",
+      "models": [
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Tap5Delay",
+      "display_label": "Tap Delay 5",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap5Level",
+      "display_label": "Tap Level 5",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap5Pan",
+      "display_label": "Tap Pan 5",
+      "models": [
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Tap6Delay",
+      "display_label": "Tap Delay 6",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap6Level",
+      "display_label": "Tap Level 6",
+      "models": [
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tap6Pan",
+      "display_label": "Tap Pan 6",
+      "models": [
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6"
+      ],
+      "model_count": 2,
+      "usage_count": 3
+    },
+    {
+      "parameter": "Taper",
+      "display_label": "Taper",
+      "models": [
+        "HD2_CompressorAutoSwell"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "TapeSpeed",
+      "display_label": null,
+      "models": [
+        "HD2_RetroReel"
+      ],
+      "model_count": 1,
+      "usage_count": 9
+    },
+    {
+      "parameter": "TempoSync1",
+      "display_label": "Tempo Sync 1",
+      "models": [
+        "HD2_Chorus",
+        "HD2_Chorus70sChorus",
+        "HD2_ChorusAmpegLiquifier",
+        "HD2_ChorusPlastiChorus",
+        "HD2_ChorusTrinityChorus",
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DL4DigDelay",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_DL4LowResDelay",
+        "HD2_DL4TubeEchoStereo",
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger",
+        "HD2_FM4Growler",
+        "HD2_FM4ObiWah",
+        "HD2_FM4Seeker",
+        "HD2_FM4SynthString",
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4ScriptPhase",
+        "HD2_MM4UVibe",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_PhaserScriptModPhase",
+        "HD2_PhaserUbiquitousVibe",
+        "HD2_ReverbGlitz",
+        "HD2_ReverbNonLinear",
+        "HD2_RingModulatorAMRingMod",
+        "HD2_Tremolo60sBiasTrem",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloOpticalTrem",
+        "HD2_TremoloPattern",
+        "HD2_TremoloTremolo",
+        "HD2_VibratoBubbleVibrato",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 49,
+      "usage_count": 183
+    },
+    {
+      "parameter": "TempoSync2",
+      "display_label": "Tempo Sync 2",
+      "models": [
+        "HD2_Chorus70sChorus",
+        "HD2_DelayCrissCross",
+        "HD2_DelayDualDelay",
+        "HD2_ReverbNonLinear",
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 5,
+      "usage_count": 23
+    },
+    {
+      "parameter": "Texture",
+      "display_label": null,
+      "models": [
+        "HD2_RetroReel"
+      ],
+      "model_count": 1,
+      "usage_count": 9
+    },
+    {
+      "parameter": "TFCoarse",
+      "display_label": null,
+      "models": [
+        "HD2_AmpWoodyBlue"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "TFFine",
+      "display_label": null,
+      "models": [
+        "HD2_AmpWoodyBlue"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Thick",
+      "display_label": "Thick",
+      "models": [
+        "HD2_DistThrifterFuzz"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Thresh",
+      "display_label": "Threshold",
+      "models": [
+        "HD2_DM4TubeComp"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "threshold",
+      "display_label": null,
+      "models": [
+        "HelixStomp_AppDSPFlowInput"
+      ],
+      "model_count": 1,
+      "usage_count": 264
+    },
+    {
+      "parameter": "Threshold",
+      "display_label": "Threshold",
+      "models": [
+        "HD2_AmpBusyOneCh1",
+        "HD2_CompressorAutoSwell",
+        "HD2_CompressorDeluxeComp",
+        "HD2_CompressorRochesterComp",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_GateNoiseGate"
+      ],
+      "model_count": 8,
+      "usage_count": 46
+    },
+    {
+      "parameter": "Time",
+      "display_label": "Time",
+      "models": [
+        "HD2_DelayAdriaticDelay",
+        "HD2_DelayBucketBrigade",
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayDuckedDelay",
+        "HD2_DelayElephantMan",
+        "HD2_DelayHarmonyDelay",
+        "HD2_DelayModChorusEcho",
+        "HD2_DelayMultiPass",
+        "HD2_DelayMultitap6",
+        "HD2_DelayPingPong",
+        "HD2_DelayPitch",
+        "HD2_DelayReverseDelay",
+        "HD2_DelaySimpleDelay",
+        "HD2_DelaySwellVintageDigital",
+        "HD2_DelayTransistorTape",
+        "HD2_DelayVintageDigitalV2",
+        "HD2_DL4DigDelay",
+        "HD2_DL4DynamicDelayStereo",
+        "HD2_DL4LowResDelay",
+        "HD2_DL4TubeEchoStereo"
+      ],
+      "model_count": 20,
+      "usage_count": 101
+    },
+    {
+      "parameter": "Time1",
+      "display_label": "Time 1",
+      "models": [
+        "HD2_PitchDualPitch",
+        "HD2_PitchSimplePitch"
+      ],
+      "model_count": 2,
+      "usage_count": 13
+    },
+    {
+      "parameter": "Time2",
+      "display_label": "Time 2",
+      "models": [
+        "HD2_PitchDualPitch"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "TimeA",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "TimeB",
+      "display_label": null,
+      "models": [
+        "HD2_DelayCrissCross"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Toe",
+      "display_label": "Toe",
+      "models": [
+        "HD2_PitchPitchWham"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    },
+    {
+      "parameter": "ToeShift",
+      "display_label": null,
+      "models": [
+        "L6SPB_PolyWham"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "tonality",
+      "display_label": null,
+      "models": [
+        "Line6BronzeMaster"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Tone",
+      "display_label": "Tone",
+      "models": [
+        "HD2_Chorus",
+        "HD2_ChorusPlastiChorus",
+        "HD2_DistCompulsiveDrive",
+        "HD2_DistDeezOneMod",
+        "HD2_DistDeezOneVintage",
+        "HD2_DistDhyanaDrive",
+        "HD2_DistHeirApparent",
+        "HD2_DistMinotaur",
+        "HD2_DistPillars",
+        "HD2_DistRamsHead",
+        "HD2_DistScream808",
+        "HD2_DistStuporOD",
+        "HD2_DL4LowResDelay",
+        "HD2_DM4BassOctaver",
+        "HD2_DM4Screamer",
+        "HD2_ReverbGanymede",
+        "HD2_ReverbPlateaux"
+      ],
+      "model_count": 17,
+      "usage_count": 79
+    },
+    {
+      "parameter": "Tracking",
+      "display_label": null,
+      "models": [
+        "L6SPB_PolyWham"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Trails",
+      "display_label": null,
+      "models": [
+        "VIC_FeedbackSim"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Transport",
+      "display_label": null,
+      "models": [
+        "VIC_DelayStutterEdit"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "TrebFreq",
+      "display_label": "Treble Frequency",
+      "models": [
+        "HD2_TremoloHarmonic"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Treble",
+      "display_label": "Treble",
+      "models": [
+        "HD2_AmpA30FawnBrt",
+        "HD2_AmpA30FawnNrm",
+        "HD2_AmpAgua51",
+        "HD2_AmpAguaSledge",
+        "HD2_AmpArchetypeClean",
+        "HD2_AmpArchetypeLead",
+        "HD2_AmpBrit2203",
+        "HD2_AmpBrit2204",
+        "HD2_AmpBritJ45Brt",
+        "HD2_AmpBritJ45Nrm",
+        "HD2_AmpBritPlexiBrt",
+        "HD2_AmpBritPlexiJump",
+        "HD2_AmpBritPlexiNrm",
+        "HD2_AmpCali400Ch1",
+        "HD2_AmpCaliBass",
+        "HD2_AmpCaliRectifire",
+        "HD2_AmpCaliTexasCh1",
+        "HD2_AmpCartographer",
+        "HD2_AmpDasBenzinMega",
+        "HD2_AmpDerailedIngrid",
+        "HD2_AmpEssexA30",
+        "HD2_AmpGermanMahadeva",
+        "HD2_AmpGermanXtraBlue",
+        "HD2_AmpGermanXtraRed",
+        "HD2_AmpGSG100",
+        "HD2_AmpInterstateZed",
+        "HD2_AmpJazzRivet120",
+        "HD2_AmpLine6Badonk",
+        "HD2_AmpLine6Clarity",
+        "HD2_AmpLine6Elmsley",
+        "HD2_AmpLine6Kinetic",
+        "HD2_AmpLine6Litigator",
+        "HD2_AmpLine6Oblivion",
+        "HD2_AmpMandarinBass200",
+        "HD2_AmpMandarinRocker",
+        "HD2_AmpMatchstickCh1",
+        "HD2_AmpMoonJump",
+        "HD2_AmpPlacaterClean",
+        "HD2_AmpPlacaterDirty",
+        "HD2_AmpPVPanama",
+        "HD2_AmpPVVitriolLead",
+        "HD2_AmpSVBeastBrt",
+        "HD2_AmpSVBeastNrm",
+        "HD2_AmpSVT4Pro",
+        "HD2_AmpTucknGo",
+        "HD2_AmpUSDeluxeNrm",
+        "HD2_AmpUSDoubleNrm",
+        "HD2_AmpUSDripmanNorm",
+        "HD2_AmpUSPrincess",
+        "HD2_AmpUSSuperNorm",
+        "HD2_AmpUSSuperVib",
+        "HD2_AmpWhoWatt100",
+        "HD2_AmpWoodyBlue",
+        "HD2_DelayCosmosEcho",
+        "HD2_DistAmpegScramblerOD",
+        "HD2_DistDerangedMaster",
+        "HD2_DistKWB",
+        "HD2_DistObsidian7000",
+        "HD2_DistRegalBassDI",
+        "HD2_DistTeemah",
+        "HD2_DistValveDriver",
+        "HD2_DL4DigDelay",
+        "HD2_DM4BuzzSaw",
+        "HD2_DM4FacialFuzz",
+        "HD2_DM4Overdrive",
+        "HD2_DM4Screamer",
+        "HD2_DM4SubOctFuzz",
+        "HD2_DM4TubeDrive",
+        "HD2_PreampPlacaterDirty",
+        "VIC_PitchTwelveString"
+      ],
+      "model_count": 70,
+      "usage_count": 123
+    },
+    {
+      "parameter": "TuningFork",
+      "display_label": null,
+      "models": [
+        "HD2_AmpWoodyBlue"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Type",
+      "display_label": "Type",
+      "models": [
+        "HD2_CompressorLAStudioComp",
+        "HD2_FM4ObiWah",
+        "HD2_FM4TronDown",
+        "HelixStomp_AppDSPFlowOutputSend"
+      ],
+      "model_count": 4,
+      "usage_count": 164
+    },
+    {
+      "parameter": "UltraHi",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "UltraLo",
+      "display_label": null,
+      "models": [
+        "HD2_AmpSVT4Pro"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "VarDelayAmpl",
+      "display_label": null,
+      "models": [
+        "VIC_DynPlate"
+      ],
+      "model_count": 1,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Variamp",
+      "display_label": null,
+      "models": [
+        "HD2_AmpWoodyBlue"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "Version",
+      "display_label": "Version",
+      "models": [
+        "HD2_DistCompulsiveDrive"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "VibratoDepth",
+      "display_label": "Vibrato Depth",
+      "models": [
+        "HD2_Chorus70sChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "VibratoRate",
+      "display_label": "Vibrato Rate",
+      "models": [
+        "HD2_Chorus70sChorus"
+      ],
+      "model_count": 1,
+      "usage_count": 16
+    },
+    {
+      "parameter": "Voice",
+      "display_label": "Voice",
+      "models": [
+        "HD2_AmpCaliBass",
+        "HD2_AmpPlacaterDirty",
+        "HD2_DistDhyanaDrive",
+        "HD2_PreampPlacaterDirty"
+      ],
+      "model_count": 4,
+      "usage_count": 8
+    },
+    {
+      "parameter": "VolSens",
+      "display_label": "Volume Sensitivity",
+      "models": [
+        "HD2_MM4OptoTremolo",
+        "HD2_MM4UVibe"
+      ],
+      "model_count": 2,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Voltage",
+      "display_label": null,
+      "models": [
+        "HD2_DistHeirApparent",
+        "HD2_DistPrizeDrive"
+      ],
+      "model_count": 2,
+      "usage_count": 6
+    },
+    {
+      "parameter": "Volume",
+      "display_label": null,
+      "models": [
+        "HD2_DistRegalBassDI"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "VolumeTaper",
+      "display_label": "Volume Taper Curve",
+      "models": [
+        "HD2_VolPanVol"
+      ],
+      "model_count": 1,
+      "usage_count": 53
+    },
+    {
+      "parameter": "Wave",
+      "display_label": "Wave",
+      "models": [
+        "HD2_FM4AttackSynth"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "WaveShape",
+      "display_label": "Wave Shape",
+      "models": [
+        "HD2_Chorus",
+        "HD2_PhaserDeluxePhaser",
+        "HD2_TremoloHarmonic",
+        "HD2_TremoloPattern",
+        "HD2_TremoloTremolo"
+      ],
+      "model_count": 5,
+      "usage_count": 11
+    },
+    {
+      "parameter": "Wet Level",
+      "display_label": "Wet Level",
+      "models": [
+        "HD2_DelayDoubleDouble"
+      ],
+      "model_count": 1,
+      "usage_count": 2
+    },
+    {
+      "parameter": "Width",
+      "display_label": "Width",
+      "models": [
+        "HD2_FlangerGrayFlanger",
+        "HD2_FlangerHarmonicFlanger"
+      ],
+      "model_count": 2,
+      "usage_count": 8
+    },
+    {
+      "parameter": "Wow Flt",
+      "display_label": "Wow Flt",
+      "models": [
+        "HD2_DL4TubeEchoStereo"
+      ],
+      "model_count": 1,
+      "usage_count": 1
+    },
+    {
+      "parameter": "WowFlutter",
+      "display_label": "Wow Flutter",
+      "models": [
+        "HD2_DelayCosmosEcho",
+        "HD2_DelayTransistorTape"
+      ],
+      "model_count": 2,
+      "usage_count": 25
+    },
+    {
+      "parameter": "WowFluttr",
+      "display_label": null,
+      "models": [
+        "HD2_RetroReel"
+      ],
+      "model_count": 1,
+      "usage_count": 9
+    },
+    {
+      "parameter": "Xover",
+      "display_label": "Crossover",
+      "models": [
+        "HD2_ReverbGlitz"
+      ],
+      "model_count": 1,
+      "usage_count": 3
+    }
+  ]
+}

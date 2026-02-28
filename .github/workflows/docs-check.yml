@@ -1,0 +1,63 @@
+name: Docs Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  docs-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate JSON artifacts
+        run: |
+          node -e "const fs=require('fs'); ['schema/hlx.schema.json','reference/hlx_model_catalog.json','reference/hlx_parameter_index.json'].forEach(p=>{JSON.parse(fs.readFileSync(p,'utf8')); console.log('OK JSON:', p);});"
+
+      - name: Validate internal Markdown links
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+
+          const root = process.cwd();
+          const docsDir = path.join(root, 'docs');
+          const markdownFiles = [
+            'README.md',
+            'DISCLAIMER.md',
+            'CODE_OF_CONDUCT.md',
+            'SECURITY.md',
+            ...fs.readdirSync(docsDir).filter((f) => f.endsWith('.md')).map((f) => path.join('docs', f)),
+          ];
+
+          const pattern = /\[[^\]]+\]\(([^)]+)\)/g;
+          const errors = [];
+
+          for (const relFile of markdownFiles) {
+            const absFile = path.join(root, relFile);
+            const text = fs.readFileSync(absFile, 'utf8');
+            for (const match of text.matchAll(pattern)) {
+              const target = match[1];
+              if (!target || target.startsWith('http://') || target.startsWith('https://') || target.startsWith('mailto:') || target.startsWith('#')) {
+                continue;
+              }
+              const cleanTarget = target.split('#')[0];
+              const targetPath = path.resolve(path.dirname(absFile), cleanTarget);
+              if (!fs.existsSync(targetPath)) {
+                errors.push(`${relFile} -> ${target}`);
+              }
+            }
+          }
+
+          if (errors.length > 0) {
+            console.log('Broken internal links:');
+            errors.forEach((err) => console.log(' -', err));
+            process.exit(1);
+          }
+
+          console.log('All internal Markdown links resolved.');
+          NODE
