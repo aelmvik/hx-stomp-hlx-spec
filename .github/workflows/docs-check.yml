@@ -18,6 +18,74 @@ jobs:
         run: |
           node -e "const fs=require('fs'); ['schema/hlx.schema.json','reference/hlx_model_catalog.json','reference/hlx_parameter_index.json'].forEach(p=>{JSON.parse(fs.readFileSync(p,'utf8')); console.log('OK JSON:', p);});"
 
+      - name: Validate reference artifact consistency
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+
+          const modelCatalog = JSON.parse(fs.readFileSync('reference/hlx_model_catalog.json', 'utf8'));
+          const parameterIndex = JSON.parse(fs.readFileSync('reference/hlx_parameter_index.json', 'utf8'));
+
+          const fail = (msg) => {
+            console.error(msg);
+            process.exit(1);
+          };
+
+          if (!Array.isArray(modelCatalog.models)) {
+            fail('model catalog: missing or invalid models array');
+          }
+          if (!Array.isArray(parameterIndex.parameters)) {
+            fail('parameter index: missing or invalid parameters array');
+          }
+
+          const modelIds = modelCatalog.models.map((m) => m && m.model_id);
+          if (modelIds.some((id) => typeof id !== 'string' || id.length === 0)) {
+            fail('model catalog: each model must include a non-empty string model_id');
+          }
+
+          const duplicateModelIds = modelIds.filter((id, i) => modelIds.indexOf(id) !== i);
+          if (duplicateModelIds.length > 0) {
+            fail(`model catalog: duplicate model_id values found (${[...new Set(duplicateModelIds)].join(', ')})`);
+          }
+
+          const modelIdSet = new Set(modelIds);
+          const badParameterEntries = [];
+          const unknownModelRefs = new Set();
+
+          for (const entry of parameterIndex.parameters) {
+            if (!entry || typeof entry.parameter !== 'string' || entry.parameter.length === 0) {
+              badParameterEntries.push('<missing parameter>');
+              continue;
+            }
+            if (!Array.isArray(entry.models)) {
+              badParameterEntries.push(entry.parameter);
+              continue;
+            }
+            for (const modelId of entry.models) {
+              if (!modelIdSet.has(modelId)) {
+                unknownModelRefs.add(modelId);
+              }
+            }
+          }
+
+          if (badParameterEntries.length > 0) {
+            fail(`parameter index: invalid entries found (${[...new Set(badParameterEntries)].join(', ')})`);
+          }
+
+          if (unknownModelRefs.size > 0) {
+            fail(`parameter index: references unknown model_id values (${[...unknownModelRefs].join(', ')})`);
+          }
+
+          if (modelCatalog.summary && modelCatalog.summary.counts) {
+            const stated = modelCatalog.summary.counts.models_total_union;
+            if (typeof stated === 'number' && stated !== modelCatalog.models.length) {
+              fail(`model catalog: summary.counts.models_total_union=${stated} does not match models.length=${modelCatalog.models.length}`);
+            }
+          }
+
+          console.log('Reference artifact consistency checks passed.');
+          NODE
+
       - name: Validate internal Markdown links
         run: |
           node - <<'NODE'
@@ -25,14 +93,21 @@ jobs:
           const path = require('path');
 
           const root = process.cwd();
-          const docsDir = path.join(root, 'docs');
-          const markdownFiles = [
-            'README.md',
-            'DISCLAIMER.md',
-            'CODE_OF_CONDUCT.md',
-            'SECURITY.md',
-            ...fs.readdirSync(docsDir).filter((f) => f.endsWith('.md')).map((f) => path.join('docs', f)),
-          ];
+          const walk = (dir) => {
+            const out = [];
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+              const full = path.join(dir, entry.name);
+              if (entry.isDirectory()) {
+                if (entry.name === '.git' || entry.name === 'node_modules') continue;
+                out.push(...walk(full));
+              } else if (entry.isFile() && entry.name.endsWith('.md')) {
+                out.push(path.relative(root, full));
+              }
+            }
+            return out;
+          };
+
+          const markdownFiles = walk(root);
 
           const pattern = /\[[^\]]+\]\(([^)]+)\)/g;
           const errors = [];

@@ -422,7 +422,7 @@
       "additionalProperties": true,
       "patternProperties": {
         "^commandInst\\d+$": {
-          "$ref": "#/$defs/freeObject"
+          "$ref": "#/$defs/commandInst"
         }
       }
     },
